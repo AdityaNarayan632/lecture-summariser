@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Echo-Summarize</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>🎧 Echo-Summarize</h1>
+    <p class="subtitle">
+      Upload a lecture audio and get instant study material
+    </p>
+
+    <div class="upload-card">
+      <input type="file" id="audioFile" accept="audio/*" />
+      <button onclick="upload()">Upload & Process</button>
+      <p id="status" class="status"></p>
+    </div>
+
+    <div id="result" class="result hidden">
+      <section>
+        <h2>📌 Summary</h2>
+        <ul id="summary"></ul>
+      </section>
+
+      <section>
+        <h2>📘 Key Terms</h2>
+        <ul id="terms"></ul>
+      </section>
+
+      <section>
+        <h2>📝 Practice MCQs</h2>
+        <div id="mcqs"></div>
+      </section>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
